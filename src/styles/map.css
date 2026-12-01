@@ -1,4 +1,4 @@
-/* Valara haritası: gece tabelası çerçevesinde, karanlık sayfa. */
+/* Yenimarmara haritası: gece tabelası çerçevesinde, karanlık sayfa. */
 body:has(.city-map){background:#0d1226;color:#f2e6cf;color-scheme:dark}
 .city-map{max-width:1240px;margin:0 auto;padding:40px 32px 56px}
 .map-heading{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:22px}

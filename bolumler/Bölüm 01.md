@@ -103,11 +103,11 @@ Pencereden boğaz görünüyordu. Su kurşun rengindeydi; karşı kıyıdaki evl
 
 Garson ızgarayı getirdi. Selim ekmeği bölüp yarısını Tamer'in tabağına koydu.
 
-— Valara'yı bilir misin?
+— Yenimarmara'yı bilir misin?
 
 — Bir kere gittim. Gençken.
 
-— Gençken gittiğin yer değil artık. Turist geliyor, gemi geliyor, para geliyor. Kriz diyorlar, herkes ağlıyor; Valara'da oteller yine doluyor. Oradaki eski adamların bir kısmı yaşlandı, bir kısmı uyudu. Yer var. Bizim orada bir adamımız olmalı.
+— Gençken gittiğin yer değil artık. Turist geliyor, gemi geliyor, para geliyor. Kriz diyorlar, herkes ağlıyor; Yenimarmara'da oteller yine doluyor. Oradaki eski adamların bir kısmı yaşlandı, bir kısmı uyudu. Yer var. Bizim orada bir adamımız olmalı.
 
 — Ben.
 
@@ -117,7 +117,7 @@ Tamer çatalını tabağın kenarına bıraktı. Bu sabah bir torba eşyayla kap
 
 — Ne yapacağım orada?
 
-— Önce bir iş. Küçük değil ama zor da değil. Vedat Vardar diye biri var; liman işlerini bilir. Bize bir mal getiriyor, biz de karşılığını ödüyoruz. Yarın öğleden sonra. Para Valara'da, hazır. Sen gidip teslim edeceksin, malın yola çıktığını göreceksin. O kadar.
+— Önce bir iş. Küçük değil ama zor da değil. Vedat Vardar diye biri var; liman işlerini bilir. Bize bir mal getiriyor, biz de karşılığını ödüyoruz. Yarın öğleden sonra. Para Yenimarmara'da, hazır. Sen gidip teslim edeceksin, malın yola çıktığını göreceksin. O kadar.
 
 — Ne kadar para?
 
@@ -145,7 +145,7 @@ Selim güldü, Tamer de güldü. Şaka bir cevap değildi; bunu ikisi de biliyor
 
 Selim bardağını kaldırıp bir yudum su içti.
 
-— Cevdet Arslan. Duymuşsundur belki. Valara'da oturur, her yerde tanıdığı vardır. Bizim işimize karışmaz; insanları bir araya getirir, sonra çekilir.
+— Cevdet Arslan. Duymuşsundur belki. Yenimarmara'da oturur, her yerde tanıdığı vardır. Bizim işimize karışmaz; insanları bir araya getirir, sonra çekilir.
 
 — Ben orada kiminle çalışacağım?
 
@@ -169,7 +169,7 @@ Selim başını salladı, sanki bir konu kapanmıştı. Sonra elini masanın üs
 
 — Babamın saati.
 
-— Biliyorum. Valara'da yenisini alırsın. Orada işi bitirince ne istersen alırsın. Bir otel belki. Belki bir gazino. Sen müziği seversin.
+— Biliyorum. Yenimarmara'da yenisini alırsın. Orada işi bitirince ne istersen alırsın. Bir otel belki. Belki bir gazino. Sen müziği seversin.
 
 — Müziği sevmekle gazino işletmek ayrı şeyler.
 
@@ -183,7 +183,7 @@ Tamer parayı aldı, saymadan cebine koydu. Dışarıda şehir yağmurdan sonra 
 
 * * *
 
-Uç Uç'un uçağı Valara'ya alçalırken körfez bir an bütünüyle göründü. Tamer pencereye eğildi. Su, Dersina'daki gibi kurşun rengi değil, kıyılara yaklaştıkça açılan koyu bir maviydi. İki kara parçası körfezi iki yandan kucaklıyor, ortada iki ada duruyordu: birinin yamaçları bahçeli, büyük evlerle kaplıydı; öbürü daha kayalık ve boştu, burnunda beyaz bir kule seçiliyordu. Doğu kıyısında güneşte parlayan otel cepheleri ve palmiyelerle bölünmüş uzun bir sahil yolu, batıda ise vinçler, depoların gri çatıları ve birkaç fabrika bacası vardı. Uçak döndüğünde manzara kanadın altında kayboldu.
+Uç Uç'un uçağı Yenimarmara'ya alçalırken boğaz bir an bütünüyle göründü. Tamer pencereye eğildi. Su, Dersina'daki gibi kurşun rengi değil, kıyılara yaklaştıkça açılan koyu bir maviydi. İki kara parçasının arasından geçen boğaz ortada genişliyor, iki asma köprü onu iki yerinden dikiyordu. Doğu kıyısında, yuvarlak bir körfezin çevresinde güneşte parlayan otel cepheleri ve palmiyelerle bölünmüş uzun bir sahil yolu, batıda ise vinçler, depoların gri çatıları ve birkaç fabrika bacası vardı. Uçak döndüğünde manzara kanadın altında kayboldu.
 
 Terminal alçak ve genişti. İçeride anonslar yankılanıyor, bagaj arabalarının tekerlekleri mozaik zeminde tıkırdıyordu. Kasım olmasına rağmen hava Dersina'dan bütünüyle başkaydı; cam kapılar açıldıkça içeri ılık, yakıt kokulu bir rüzgâr giriyordu. Tamer ceketini çıkarıp koluna aldı.
 
@@ -217,11 +217,11 @@ Kemal, Tamer'in çantasını bagaj yerine arka koltuğa koydu. Tamer bunu görd�
 
 Tamer güldü. Kemal ona baktı, gülmenin iyi bir işaret olup olmadığına karar vermeye çalışır gibiydi, sonra kendisi de güldü ve motoru çalıştırdı. Motor ince, sabırlı bir uğultuyla canlandı.
 
-— Vedat Bey saat dörtte bekliyor, dedi Kemal havalimanı yoluna çıkarken. Limanda, batı yakasında. Önce sizi otele bırakayım dedim, otel karşı tarafta, Palmiye'de. Ama gidip gelmek iki saat sürer, köprüde bu saatte ne olacağı belli olmaz. Bir de bagajla... Yani sizin de uygun görürseniz önce işi bitirelim.
+— Vedat Bey saat dörtte bekliyor, dedi Kemal havalimanı yoluna çıkarken. Limanda, karşı yakada, Çanadere'de. Otel bu tarafta, Palmiye'de, ama ters yönde. Önce oraya gidip sonra köprüyü geçmek iki saat sürer, köprüde bu saatte ne olacağı belli olmaz. Bir de bagajla... Yani sizin de uygun görürseniz önce işi bitirelim.
 
 — Bitirelim.
 
-Kemal rahatladı. Yol, alçak sanayi yapılarının, tel örgülü depoların ve araya sıkışmış küçük kahvehanelerin arasından ilerliyordu. Bir fabrikanın önünde mavi tulumlu işçiler duvar dibine oturmuş, gazete kâğıdına sarılı ekmeklerini yiyordu. Kırmızı siyah bir futbol bayrağı bir balkondan sarkıyordu. Tamer, kıyıya yaklaştıkça karşı yakanın beyaz cephelerinin bir sıra diş gibi dizildiğini gördü. Kemal parmağıyla gösterdi.
+Kemal rahatladı. Köprüyü geçtiler. Yol, alçak sanayi yapılarının, tel örgülü depoların ve araya sıkışmış küçük kahvehanelerin arasından ilerliyordu. Bir fabrikanın önünde mavi tulumlu işçiler duvar dibine oturmuş, gazete kâğıdına sarılı ekmeklerini yiyordu. Kırmızı siyah bir futbol bayrağı bir balkondan sarkıyordu. Tamer, kıyıya yaklaştıkça karşı yakanın beyaz cephelerinin bir sıra diş gibi dizildiğini gördü. Kemal parmağıyla gösterdi.
 
 — Oteliniz orada. Şu iki yüksek binanın arasında bir yerde. Buradan görünmez.
 
@@ -701,7 +701,7 @@ Melis bir dakika daha oturdu. Saksafon parçayı bitirdi; Tamer bu kez sonun ger
 
 * * *
 
-Otele döndüklerinde gece yarısını geçmişti. Kemal yol boyunca bir şey sormadı; yalnızca köprünün başında, naylon rüzgârla yine şişince, cam sanayiden gelene kadar arka koltuğa kimseyi oturtmayacağını söyledi. Tamer onu yan sokakta bırakıp otele yürüdü.
+Otele döndüklerinde gece yarısını geçmişti. Kemal yol boyunca bir şey sormadı; yalnızca Kordon'un başında, naylon rüzgârla yine şişince, cam sanayiden gelene kadar arka koltuğa kimseyi oturtmayacağını söyledi. Tamer onu yan sokakta bırakıp otele yürüdü.
 
 Resepsiyonda gece nöbetçisi vardı; genç, bıyıklı, gözleri uykudan şişmiş bir çocuk. Tamer anahtarını isteyince panodan aldı ve uzatmadan önce bankonun altına eğildi.
 

@@ -3,14 +3,14 @@ import Layout from '../layouts/Layout.astro';
 import {book,chapters,href} from '../lib/content';
 import atlas from '../data/harita.json';
 import '../styles/map.css';
-// Valara haritası: bölge adları her zaman görünür; mekân işaretleri karakterlerle aynı kuralla, okudukça açılır.
+// Yenimarmara haritası: bölge adları her zaman görünür; mekân işaretleri karakterlerle aynı kuralla, okudukça açılır.
 const firstChapter=chapters()[0];
-const sides=['Batı yakası','Doğu yakası','Ada'];
+const sides=['Batı yakası','Doğu yakası','Adalar'];
 ---
-<Layout title="Valara Haritası" description={`${book.title}: Valara'nın 1986 haritası. Bölgeler ve okudukça açılan mekânlar.`}>
+<Layout title="Yenimarmara Haritası" description={`${book.title}: Yenimarmara ve Marmara Boğazları'nın 1986 haritası. Bölgeler ve okudukça açılan mekânlar.`}>
 <main id="main" class="city-map">
  <header class="map-heading">
-  <div><span class="eyebrow">VALARA · 1986</span><h1>Şehrin <em>Haritası</em></h1></div>
+  <div><span class="eyebrow">MARMARA BOĞAZLARI · 1986</span><h1>Şehrin <em>Haritası</em></h1></div>
   <div class="map-heading-side">
    <p id="map-scope" aria-live="polite">Bir bölgeye ya da işarete dokun.</p>
    <button id="map-mode" type="button">Tüm mekânları göster</button>
@@ -18,9 +18,9 @@ const sides=['Batı yakası','Doğu yakası','Ada'];
  </header>
 
  <div class="map-frame">
-  <div class="map-stage" id="map-stage" tabindex="0" aria-label="Valara haritası. Yakınlaştırmak için artı ve eksi tuşlarını, kaydırmak için ok tuşlarını kullan.">
+  <div class="map-stage" id="map-stage" tabindex="0" aria-label="Yenimarmara haritası. Yakınlaştırmak için artı ve eksi tuşlarını, kaydırmak için ok tuşlarını kullan.">
    <div class="map-world" id="map-world" style={`width:${atlas.width}px;height:${atlas.height}px`}>
-    <img src={href('harita/valara-1986-1600.webp')} srcset={`${href('harita/valara-1986-1600.webp')} 1600w, ${href('harita/valara-1986-3200.webp')} 3200w`} sizes="1600px" width={atlas.width} height={atlas.height} alt="Valara'nın kuşbakışı haritası: ortada Valara Körfezi, iki yakada bölgeler, körfezde Paşa ve Fener adaları." draggable="false" decoding="async" fetchpriority="high"/>
+    <img src={href('harita/yenimarmara-1986-1600.webp')} srcset={`${href('harita/yenimarmara-1986-1600.webp')} 1600w, ${href('harita/yenimarmara-1986-3200.webp')} 3200w`} sizes="1600px" width={atlas.width} height={atlas.height} alt="Marmara Boğazları ilinin kuşbakışı haritası: ortada Dardanos Boğazı ve üstündeki iki köprü, batıda Gelikent Yarımadası ve Parion, doğuda Yenimarmara ve Kordon Körfezi, güneyde Kazdağ." draggable="false" decoding="async" fetchpriority="high"/>
     <svg class="map-districts" viewBox={`0 0 ${atlas.width} ${atlas.height}`} aria-hidden="true">
      {atlas.districts.map(d=><path d={d.d} data-district={d.name}/>)}
     </svg>

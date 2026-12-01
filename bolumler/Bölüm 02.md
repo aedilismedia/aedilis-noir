@@ -57,7 +57,7 @@ Tamer cebindeki zarfı çıkarıp Kemal'e uzattı. Kemal kâğıdı okudu, çevi
 
 Kemal gözlüğünü düzeltti.
 
-— Karşı yakada bir kahvehane var bu isimde, duymuştum. Sarnıç'la Eski Valara'nın arasında bir yerde, kıyıya yakın. Ben hiç gitmedim. Oralarda kahvehaneye benim gibi biri girince herkes dönüp bakar, borç almaya mı geldi, haciz için mi diye.
+— Karşı yakada bir kahvehane var bu isimde, duymuştum. Sarnıç'ta, Kalyon İskelesi'nin üstünde bir yerde, kıyıya yakın. Ben hiç gitmedim. Oralarda kahvehaneye benim gibi biri girince herkes dönüp bakar, borç almaya mı geldi, haciz için mi diye.
 
 Tamer kâğıdı geri aldı. Defterden yırtılmış bir sayfa, tükenmez kalem, imza yok, saat var. Resepsiyondaki adamın tarif ettiği kişi buysa, iki gün önce ağabeyini batı yakasındaki bir depoda kaybetmişti. Böyle biri buluşma yeri olarak Kordon'da, camlı vitrini olan bir pastaneyi seçmezdi. Ama Tamer bundan emin olacak kadar ne o adamı ne de bu şehri tanıyordu.
 
@@ -87,7 +87,7 @@ Kordon'daki iskele, bir tren istasyonunun bekleme salonu gibi dar ve uzundu. Gi�
 
 Vapur geldiğinde iskeleye bağlanması uzun sürdü. Halatı tutan genç tayfa iki kez ıskaladı, ikincisinde iskeledeki görevli ona bir şey söyledi ve ikisi de güldü. Tamer alt katın kıç tarafına geçti, cam kenarındaki tahta sıralardan birine oturdu. Karşısında, dizlerinin üstünde bir dosya tutan, takım elbiseli bir adam uyukluyordu. Başı her öne düştüğünde uyanıyor, dosyayı yeniden kavrıyordu.
 
-On beş yıl önce Dersina'da vapura bindiğinde çaycı tepsisini omzunun üstünde taşıyarak dolaşırdı. Burada da bir çaycı vardı ama tepsiyi taşımıyor, kıçtaki küçük büfenin arkasından sesleniyordu. Tamer çay istemedi. Pencereden körfezi seyretti. Su, gökyüzü kapalı olduğu için düz ve koyu bir kurşun rengindeydi; yalnızca vapurun açtığı iz beyazlıyor, o da birkaç saniyede kapanıyordu. Sağ tarafta, körfezin ortasında, Paşa Adası'nın yamaçları duruyordu. Ağaçların arasından seçilen büyük evlerin bazılarında, gündüz olmasına rağmen, ışıklar yanıyordu. Tamer o evlerde oturanların elektrik faturasını kimin ödediğini merak etti, sonra bunun ne kendisine ne de bir başkasına faydası olmadığını düşünüp gözünü öbür tarafa çevirdi.
+On beş yıl önce Dersina'da vapura bindiğinde çaycı tepsisini omzunun üstünde taşıyarak dolaşırdı. Burada da bir çaycı vardı ama tepsiyi taşımıyor, kıçtaki küçük büfenin arkasından sesleniyordu. Tamer çay istemedi. Pencereden boğazı seyretti. Su, gökyüzü kapalı olduğu için düz ve koyu bir kurşun rengindeydi; yalnızca vapurun açtığı iz beyazlıyor, o da birkaç saniyede kapanıyordu. Sol tarafta, kıyıya yakın, Paşa Adası'nın yamaçları duruyordu. Ağaçların arasından seçilen büyük evlerin bazılarında, gündüz olmasına rağmen, ışıklar yanıyordu. Tamer o evlerde oturanların elektrik faturasını kimin ödediğini merak etti, sonra bunun ne kendisine ne de bir başkasına faydası olmadığını düşünüp gözünü öbür tarafa çevirdi.
 
 Karşı yakanın iskelesi daha eskiydi. Taş rıhtımın kenarındaki demir babalar pastan turuncuya dönmüştü. İskeleden çıkan yol hafif bir yokuşla içeri doğru kıvrılıyor, iki yanında birbirine yaslanmış alçak apartmanlar sıralanıyordu. Zemin katlarda bir nalbur, bir fırın, bir terzi, kepengi yarıya kadar inik bir kunduracı vardı. Fırının önünde kâğıt torbalarla bekleyen kadınlar sırayla içeri giriyordu. Bir çırak, bir apartmanın girişindeki merdivenlerde oturmuş, önündeki tahta kasadan domatesleri ayıklıyor, çürükleri yanındaki kovaya atıyordu.
 
@@ -101,7 +101,7 @@ Teşekkür etti. Kadın arkasından ekledi:
 
 * * *
 
-Deniz Yıldızı iki eski apartmanın zemin katları arasına sıkışmıştı. Ahşap doğramaların mavi boyası yer yer kabarmış, kabaran yerlerin altından daha eski bir yeşil görünüyordu. Camın iç tarafına bantla tutturulmuş bir kartonda çayın fiyatı yazıyordu; rakamın üstü iki kez çizilmiş, en alta üçüncü bir rakam eklenmişti. Kartonun yanında, kenarları kıvrılmış bir afiş Valaraspor'un pazar günkü maçını duyuruyordu. Kapının önünde yazdan kalma iki metal sandalye zincirle birbirine bağlanmıştı.
+Deniz Yıldızı iki eski apartmanın zemin katları arasına sıkışmıştı. Ahşap doğramaların mavi boyası yer yer kabarmış, kabaran yerlerin altından daha eski bir yeşil görünüyordu. Camın iç tarafına bantla tutturulmuş bir kartonda çayın fiyatı yazıyordu; rakamın üstü iki kez çizilmiş, en alta üçüncü bir rakam eklenmişti. Kartonun yanında, kenarları kıvrılmış bir afiş Yenimarmaraspor'un pazar günkü maçını duyuruyordu. Kapının önünde yazdan kalma iki metal sandalye zincirle birbirine bağlanmıştı.
 
 İçerisi dışarıdan göründüğünden kalabalıktı. Mermer görünümlü küçük masaların yarısı doluydu. Dip tarafta iki masada tavla oynanıyor, zarların tahtaya çarpışı, tahtanın kenarına vurulan pulların tıkırtısıyla karışıyordu. Ocak arka duvardaydı. Ocağın başında, kolları dirseğine kadar sıvalı, yaşlı bir adam çay bardaklarını sıcak suya batırıp çıkarıyordu. Duvarda, cam çerçeve içinde, eski bir futbol takımının siyah beyaz fotoğrafı asılıydı. Fotoğraftaki oyuncuların hepsi kollarını göğüslerinde kavuşturmuş, objektife değil biraz yukarı bakıyordu. Rafın üstünde kısık bir radyo bir ilçenin hava durumunu okuyordu.
 
@@ -269,7 +269,7 @@ Levent bunu düşündü. Düşünürken başının üstündeki güneş gözlüğ
 
 — Ya sen? dedi. Sen ne kaybettin?
 
-Tamer bu soruyu beklemiyordu. Selim'in parasını kaybetmişti; ama o para hiçbir zaman onun olmamıştı. Bir gömlek kaybetmişti; manşetindeki leke yıkansa da çıkmamıştı. On beş yıl, ama onu bu depoda kaybetmemişti. Valara'ya geldiği ilk gün, kendisine verilen ilk işte, başkalarının gözünde ne olduğunu kaybetmişti belki. Dersina'da, Fırtına Lokantası'nın arka odasında Selim ona "kardeşim" demişti. Telefonda dememişti.
+Tamer bu soruyu beklemiyordu. Selim'in parasını kaybetmişti; ama o para hiçbir zaman onun olmamıştı. Bir gömlek kaybetmişti; manşetindeki leke yıkansa da çıkmamıştı. On beş yıl, ama onu bu depoda kaybetmemişti. Yenimarmara'ya geldiği ilk gün, kendisine verilen ilk işte, başkalarının gözünde ne olduğunu kaybetmişti belki. Dersina'da, Fırtına Lokantası'nın arka odasında Selim ona "kardeşim" demişti. Telefonda dememişti.
 
 — Bir başlangıç kaybettim, dedi. Bir de o masada bir adamla tanışmıştım. Saatine sadık biriydi. Bir işi önce saatini konuşarak başlatıyordu. İçeride on beş yıl böyle bir adama çok rastlamadım.
 
@@ -287,7 +287,7 @@ Tamer yolcu koltuğuna oturdu. Koltuk alçaktı; dizleri torpidoya yakın kalıy
 
 — Bunlar kim?
 
-— DZS. Levent gazı verdi, araba kaldırımdan indi. Bilmezsin. Sen içeri girdiğinde bunlar daha okula gidiyordu. Bu kaset geçen yıl çıktı, Duvar Kırıkları. Valara'da gece açık olan her yerde bunu çalıyorlar artık. Ağabeyim sevmezdi. Cenaze müziği gibi, derdi. Ben de derdim ki, cenaze müziği de seni bekliyor bir gün.
+— DZS. Levent gazı verdi, araba kaldırımdan indi. Bilmezsin. Sen içeri girdiğinde bunlar daha okula gidiyordu. Bu kaset geçen yıl çıktı, Duvar Kırıkları. Yenimarmara'da gece açık olan her yerde bunu çalıyorlar artık. Ağabeyim sevmezdi. Cenaze müziği gibi, derdi. Ben de derdim ki, cenaze müziği de seni bekliyor bir gün.
 
 Sustu. Arabayı ikinci vitese aldı, sonra üçüncüye. Bir süre şarkıyı dinlediler. Şarkı Tamer'in alışık olduğu hiçbir şeye benzemiyordu; ne gazinoya, ne radyonun sabah programlarına. Sözleri motorun sesinden seçemedi. Hoşuna gidip gitmediğine de karar vermedi.
 
@@ -307,7 +307,7 @@ Köprüye çıkan yol Demirkapı'nın fabrika duvarlarının yanından geçiyord
 
 — Sorma. Bil yeter.
 
-Köprünün ortasında trafik durdu. İleride bir kamyon arıza yapmış, iki şeridin birini kapatmıştı. Tamer camı indirdi. Aşağıda su köprünün ayaklarına vuruyor, ayakların dibinde beyaz bir köpük toplanıyordu. Rüzgâr değişmişti; körfezin açık tarafından gelen nemli bir hava arabanın içine doldu.
+Köprünün ortasında trafik durdu. İleride bir kamyon arıza yapmış, iki şeridin birini kapatmıştı. Tamer camı indirdi. Aşağıda su köprünün ayaklarına vuruyor, ayakların dibinde beyaz bir köpük toplanıyordu. Rüzgâr değişmişti; boğazın açık tarafından gelen nemli bir hava arabanın içine doldu.
 
 — Ben ağabeyimi öldüreni istiyorum, dedi Levent. Sen parayı. Belki aynı adam, belki değil. Aynıysa yolumuz bir. Değilse de birimiz ötekine yolda rastladığı şeyi söyler.
 
