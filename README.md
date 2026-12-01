@@ -81,7 +81,7 @@ Kısa, spoilersız tanıtım.
 | --- | --- |
 | Kapak tanıtımı, yazar, hedef bölüm sayısı | `kitap.json` |
 | Evren | `evren.md` |
-| Valara | `valara.md` |
+| Yenimarmara | `yenimarmara.md` |
 | Okur sözlüğü (bölümlerde `*` ile açıklanan kelimeler) | `src/data/sozluk.json` |
 
 `kitap.json` içindeki `preface` doldurulursa kapağın altında "Okura bir not" bölümü çıkar; boşsa hiç görünmez. `plannedChapters` kapakta "00 / 40 BÖLÜM" sayacını besler.

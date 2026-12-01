@@ -1,10 +1,10 @@
-// Valara haritası: sürükle, tekerlek/kıstırma ile yakınlaştır; bölge ve mekân kartları.
+// Yenimarmara haritası: sürükle, tekerlek/kıstırma ile yakınlaştır; bölge ve mekân kartları.
 type Place={id:string;name:string;district:string;x:number;y:number;chapter:number;text:string};
 type District={name:string;side:string;x:number;y:number};
 const data=JSON.parse(document.getElementById('map-data')!.textContent||'{}') as {districts:District[];places:Place[]};
 const stage=document.getElementById('map-stage') as HTMLElement;
 const world=document.getElementById('map-world') as HTMLElement;
-const W=world.offsetWidth||1600,H=world.offsetHeight||2000;
+const W=world.offsetWidth||1600,H=world.offsetHeight||1600;
 const card=document.getElementById('map-card') as HTMLElement;
 const $=(id:string)=>document.getElementById(id) as HTMLElement;
 

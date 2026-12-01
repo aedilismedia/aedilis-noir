@@ -8,4 +8,4 @@ order: 8
 chapter: 1
 draft: false
 ---
-Valara'nın Gazinolar Caddesi'ndeki birkaç mekânın sahibi olduğu söylenen kısa boylu, iri yapılı bir adam. Beyaz takımları, jöleli siyah saçları ve parmaklarındaki yüzüklerle göze çarpar. Yüksek sesle konuşur, her akşam bir programı vardır.
+Yenimarmara'nın Gazinolar Caddesi'ndeki birkaç mekânın sahibi olduğu söylenen kısa boylu, iri yapılı bir adam. Beyaz takımları, jöleli siyah saçları ve parmaklarındaki yüzüklerle göze çarpar. Yüksek sesle konuşur, her akşam bir programı vardır.
