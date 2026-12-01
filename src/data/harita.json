@@ -245,6 +245,42 @@
    "y": 634,
    "chapter": 2,
    "text": "Karşı yakanın eski vapur iskelesi. Taş rıhtımın kenarındaki demir babalar pastan turuncuya dönmüştür; iskeleden çıkan yol hafif bir yokuşla alçak apartmanların arasına kıvrılır."
+  },
+  {
+   "id": "korfezin-sesi",
+   "name": "Körfezin Sesi",
+   "district": "Altınhan",
+   "x": 1150,
+   "y": 575,
+   "chapter": 3,
+   "text": "Şehrin gazetesi. Yazı işleri eski bir iş hanının üçüncü katında; asansör bozuk, sabahları oda dünün sigarası ve soğuk çayı kokar."
+  },
+  {
+   "id": "baskomiserlik",
+   "name": "Başkomiserlik",
+   "district": "Parion",
+   "x": 420,
+   "y": 515,
+   "chapter": 3,
+   "text": "Parion'da süslemesiz bir kamu binası. İkinci kattaki odalar avluya bakar; avlu sabahları devriye arabaları ve ifadeye çağrılanlarla dolar."
+  },
+  {
+   "id": "liman-cay-ocagi",
+   "name": "Liman girişindeki çay ocağı",
+   "district": "Karanlık Liman",
+   "x": 360,
+   "y": 925,
+   "chapter": 3,
+   "text": "Bekçi kulübesinin yanında, kepengi yarı açık küçük bir çay ocağı. Ocakçısı otuz yıldır limanda; tost da yapar."
+  },
+  {
+   "id": "vardar-evi",
+   "name": "Vardar'ların evi",
+   "district": "Sarnıç",
+   "x": 492,
+   "y": 590,
+   "chapter": 3,
+   "text": "Sarnıç'ta yokuşun ortasında dört katlı eski bir apartman."
   }
  ]
 }
